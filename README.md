@@ -1,12 +1,12 @@
 <h1 align="center">Hi 👋, I'm Kangkai</h1>
 
 <!-- Year progress bar -->
-<p align="center">⏳ Year progress { █████████████████████████████▁ } 96.84 %</p>
+<p align="center">⏳ Year progress { █████████████████████████████▁ } 96.90 %</p>
 
 ---
 
 <!-- Auto update time -->
-<p align="center">⏰ Updated on Sun, 20 Dec 2026 11:20:31 GMT</p>
+<p align="center">⏰ Updated on Sun, 20 Dec 2026 16:29:10 GMT</p>
 
 ---
 
